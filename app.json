@@ -1,0 +1,1 @@
+{"expo":{"name":"Mellow","slug":"mellow","scheme":"mellow","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","newArchEnabled":true,"plugins":["expo-router"],"experiments":{"typedRoutes":true},"ios":{"supportsTablet":true,"bundleIdentifier":"com.mellow.app"},"android":{"package":"com.mellow.app"}}}
