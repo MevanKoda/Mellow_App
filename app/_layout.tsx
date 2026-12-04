@@ -1,6 +1,12 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { ThemeProvider, useMellowTheme } from '../src/theme/theme';
 
 export default function RootLayout() {
-  return <><StatusBar style="dark" /><Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: '#F4F8FB' } }} /></>;
+  return <ThemeProvider><ThemedStack /></ThemeProvider>;
+}
+
+function ThemedStack() {
+  const { mode, colors } = useMellowTheme();
+  return <><StatusBar style={mode === 'dark' ? 'light' : 'dark'} /><Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.background } }} /></>;
 }
